@@ -1,3 +1,4 @@
+#Modifiquei
 import random
 acertos = []
 
